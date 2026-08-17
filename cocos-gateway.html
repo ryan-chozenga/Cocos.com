@@ -1,0 +1,750 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Coco's at Gateway | Café in Area 10, Gateway Mall, Lilongwe</title>
+<meta name="description" content="Coco's at Gateway is a coffee and brunch spot inside The Gateway Mall, Area 10, Lilongwe. Rated 4.1 from 66 reviews. Dine-in and takeaway daily. Call 0999 10 99 19.">
+<meta name="keywords" content="coffee shop Lilongwe, cafe Gateway Mall, Area 10 Lilongwe cafe, brunch Lilongwe, Coco's at Gateway">
+<meta property="og:title" content="Coco's at Gateway — Café in Area 10, Lilongwe">
+<meta property="og:description" content="Coffee, brunch and a slow afternoon inside The Gateway Mall. Open daily except Tuesdays.">
+<meta property="og:type" content="restaurant.restaurant">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Work+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CafeOrCoffeeShop",
+  "name": "Coco's at Gateway",
+  "image": "",
+  "telephone": "+265999109919",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "The Gateway Mall, Area 10",
+    "addressLocality": "Lilongwe",
+    "addressCountry": "MW"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": -13.9706215,
+    "longitude": 33.7415987
+  },
+  "servesCuisine": "Café, Brunch, Coffee",
+  "priceRange": "$$",
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.1",
+    "reviewCount": "66"
+  },
+  "openingHoursSpecification": [
+    {"@type":"OpeningHoursSpecification","dayOfWeek":"Monday","opens":"08:30","closes":"17:00"},
+    {"@type":"OpeningHoursSpecification","dayOfWeek":"Wednesday","opens":"08:30","closes":"17:00"},
+    {"@type":"OpeningHoursSpecification","dayOfWeek":"Thursday","opens":"08:00","closes":"22:00"},
+    {"@type":"OpeningHoursSpecification","dayOfWeek":"Friday","opens":"08:00","closes":"22:00"},
+    {"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"08:00","closes":"22:00"},
+    {"@type":"OpeningHoursSpecification","dayOfWeek":"Sunday","opens":"08:30","closes":"17:00"}
+  ]
+}
+</script>
+<style>
+  :root{
+    --bg:#FAF3E7;
+    --paper:#FFFDF8;
+    --ink:#241611;
+    --ink-soft:#5A4636;
+    --coffee:#3B2417;
+    --coffee-deep:#241611;
+    --gold:#C89B3C;
+    --gold-soft:#E4C57C;
+    --green:#35513B;
+    --rust:#8C3B2E;
+    --line: rgba(36,22,17,0.12);
+    --radius: 4px;
+    --container: 1180px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:'Work Sans', sans-serif;
+    font-size:16px;
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3{
+    font-family:'Fraunces', serif;
+    font-weight:600;
+    line-height:1.08;
+    margin:0;
+    color:var(--coffee-deep);
+  }
+  p{margin:0;}
+  a{color:inherit; text-decoration:none;}
+  img{max-width:100%; display:block;}
+  .wrap{max-width:var(--container); margin:0 auto; padding:0 28px;}
+  .eyebrow{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:12.5px;
+    letter-spacing:0.14em;
+    text-transform:uppercase;
+    color:var(--rust);
+    display:flex;
+    align-items:center;
+    gap:10px;
+  }
+  .eyebrow::before{
+    content:"";
+    width:16px; height:1px;
+    background:var(--rust);
+    display:inline-block;
+  }
+  .btn{
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    padding:13px 24px;
+    border-radius:2px;
+    font-family:'Work Sans', sans-serif;
+    font-weight:600;
+    font-size:14.5px;
+    letter-spacing:0.01em;
+    cursor:pointer;
+    border:1px solid transparent;
+    transition: transform .18s ease, background .18s ease, color .18s ease, border-color .18s ease;
+  }
+  .btn:hover{transform: translateY(-2px);}
+  .btn-primary{background:var(--coffee-deep); color:var(--bg);}
+  .btn-primary:hover{background:var(--rust);}
+  .btn-ghost{border-color:var(--coffee-deep); color:var(--coffee-deep); background:transparent;}
+  .btn-ghost:hover{background:var(--coffee-deep); color:var(--bg);}
+  .btn-gold{background:var(--gold); color:var(--coffee-deep);}
+  .btn-gold:hover{background:var(--gold-soft);}
+
+  /* NAV */
+  header.site{
+    position:sticky; top:0; z-index:50;
+    background:rgba(250,243,231,0.92);
+    backdrop-filter:blur(6px);
+    border-bottom:1px solid var(--line);
+  }
+  nav{
+    display:flex; align-items:center; justify-content:space-between;
+    padding:18px 0;
+  }
+  .logo{
+    font-family:'Fraunces', serif;
+    font-size:22px;
+    font-weight:700;
+    letter-spacing:0.01em;
+  }
+  .logo span{color:var(--rust);}
+  .nav-links{
+    display:flex; gap:34px;
+    font-size:14.5px; font-weight:500;
+  }
+  .nav-links a{position:relative; padding:4px 0;}
+  .nav-links a::after{
+    content:""; position:absolute; left:0; bottom:0;
+    width:0; height:1px; background:var(--coffee-deep);
+    transition:width .25s ease;
+  }
+  .nav-links a:hover::after{width:100%;}
+  .nav-cta{display:flex; align-items:center; gap:18px;}
+  .nav-phone{font-family:'IBM Plex Mono', monospace; font-size:13.5px; color:var(--ink-soft); display:none;}
+  .burger{display:none;}
+
+  /* HERO */
+  .hero{
+    padding:76px 0 96px;
+    position:relative;
+    overflow:hidden;
+  }
+  .hero .wrap{
+    display:grid;
+    grid-template-columns:1.05fr 0.95fr;
+    gap:56px;
+    align-items:center;
+  }
+  .hero h1{
+    font-size:clamp(38px, 4.6vw, 60px);
+    margin:18px 0 22px;
+  }
+  .hero h1 em{
+    font-style:italic;
+    color:var(--rust);
+  }
+  .hero-sub{
+    font-size:17.5px;
+    color:var(--ink-soft);
+    max-width:46ch;
+    margin-bottom:32px;
+  }
+  .hero-actions{display:flex; gap:14px; flex-wrap:wrap; margin-bottom:34px;}
+  .hero-meta{
+    display:flex; gap:26px; flex-wrap:wrap;
+    font-family:'IBM Plex Mono', monospace;
+    font-size:13px;
+    color:var(--ink-soft);
+  }
+  .hero-meta strong{color:var(--coffee-deep);}
+
+  /* Ticket / receipt card */
+  .ticket-stage{position:relative; display:flex; justify-content:center;}
+  .ticket{
+    background:var(--paper);
+    width:280px;
+    padding:26px 24px 30px;
+    border-radius:2px;
+    box-shadow:0 30px 60px -20px rgba(36,22,17,0.35);
+    font-family:'IBM Plex Mono', monospace;
+    position:relative;
+    transform: rotate(2.2deg);
+    z-index:2;
+  }
+  .ticket::before, .ticket::after{
+    content:"";
+    position:absolute; left:0; right:0; height:14px;
+    background-image: radial-gradient(circle, var(--bg) 5px, transparent 5.5px);
+    background-size: 18px 18px;
+    background-position: -3px center;
+  }
+  .ticket::before{top:-7px;}
+  .ticket::after{bottom:-7px;}
+  .ticket-row{display:flex; justify-content:space-between; font-size:12px; margin-bottom:7px; color:var(--ink-soft);}
+  .ticket-title{
+    font-family:'Fraunces', serif;
+    font-size:20px;
+    font-weight:600;
+    color:var(--coffee-deep);
+    margin:6px 0 14px;
+    padding-bottom:14px;
+    border-bottom:1px dashed var(--line);
+  }
+  .status-pill{
+    display:inline-flex; align-items:center; gap:7px;
+    font-size:11.5px; letter-spacing:0.08em; text-transform:uppercase;
+    padding:6px 10px;
+    border-radius:20px;
+    margin:14px 0 10px;
+  }
+  .status-pill.open{background:rgba(53,81,59,0.12); color:var(--green);}
+  .status-pill.closed{background:rgba(140,59,46,0.12); color:var(--rust);}
+  .status-dot{width:7px; height:7px; border-radius:50%; background:currentColor;}
+  .ticket-note{font-size:11.5px; color:var(--ink-soft); line-height:1.5; margin-top:6px;}
+  .ticket-stamp{
+    position:absolute; bottom:-16px; right:-14px;
+    background:var(--gold);
+    color:var(--coffee-deep);
+    font-family:'Fraunces', serif;
+    font-weight:700;
+    font-size:13px;
+    padding:10px 14px;
+    border-radius:50%;
+    transform:rotate(-8deg);
+    box-shadow:0 10px 20px -8px rgba(36,22,17,0.4);
+    line-height:1.1;
+    text-align:center;
+    width:64px; height:64px;
+    display:flex; align-items:center; justify-content:center;
+  }
+  .hero-rings{
+    position:absolute;
+    width:420px; height:420px;
+    right:-90px; top:10%;
+    z-index:1;
+    opacity:0.9;
+  }
+  @media (prefers-reduced-motion: no-preference){
+    .steam-line{animation: rise 3.4s ease-in-out infinite;}
+    .steam-line:nth-child(2){animation-delay:.5s;}
+    .steam-line:nth-child(3){animation-delay:1s;}
+  }
+  @keyframes rise{
+    0%{ transform:translateY(0) scaleY(1); opacity:0;}
+    20%{opacity:.55;}
+    80%{opacity:.15;}
+    100%{ transform:translateY(-26px) scaleY(1.15); opacity:0;}
+  }
+
+  /* TRUST STRIP */
+  .trust{
+    border-top:1px solid var(--line);
+    border-bottom:1px solid var(--line);
+    background:var(--paper);
+  }
+  .trust .wrap{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:0;
+  }
+  .trust-item{
+    padding:26px 22px;
+    border-right:1px solid var(--line);
+  }
+  .trust-item:last-child{border-right:none;}
+  .trust-label{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:11px; letter-spacing:0.1em; text-transform:uppercase;
+    color:var(--ink-soft); margin-bottom:8px; display:block;
+  }
+  .trust-value{font-family:'Fraunces', serif; font-size:20px; color:var(--coffee-deep);}
+
+  /* SECTION generic */
+  section{padding:96px 0;}
+  .section-head{max-width:640px; margin-bottom:52px;}
+  .section-head h2{font-size:clamp(28px,3vw,38px); margin-top:14px;}
+  .section-head p{color:var(--ink-soft); margin-top:14px; font-size:16.5px;}
+
+  /* ATMOSPHERE */
+  .atmosphere{background:var(--coffee-deep); color:var(--bg);}
+  .atmosphere .eyebrow{color:var(--gold-soft);}
+  .atmosphere .eyebrow::before{background:var(--gold-soft);}
+  .atmosphere .wrap{
+    display:grid; grid-template-columns:1fr 1fr; gap:64px; align-items:center;
+  }
+  .atmosphere h2{color:var(--bg); font-size:clamp(26px,3vw,36px); margin:16px 0 20px;}
+  .atmosphere p.copy{color:rgba(250,243,231,0.78); font-size:16.5px; max-width:48ch;}
+  .atmosphere p.copy + p.copy{margin-top:16px;}
+  .bean-panel{
+    background:rgba(250,243,231,0.06);
+    border:1px solid rgba(250,243,231,0.16);
+    padding:38px 34px;
+    position:relative;
+  }
+  .bean-panel .quote{
+    font-family:'Fraunces', serif;
+    font-style:italic;
+    font-size:21px;
+    line-height:1.5;
+    color:var(--gold-soft);
+  }
+  .bean-panel .attrib{
+    margin-top:18px;
+    font-family:'IBM Plex Mono', monospace;
+    font-size:12px;
+    letter-spacing:0.06em;
+    color:rgba(250,243,231,0.55);
+    text-transform:uppercase;
+  }
+  .bean-dots{
+    position:absolute; top:0; right:0; bottom:0; width:60px;
+    background-image: radial-gradient(rgba(200,155,60,0.35) 1.6px, transparent 1.6px);
+    background-size:14px 14px;
+    opacity:0.5;
+  }
+
+  /* MENU */
+  .menu-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:1px;
+    background:var(--line);
+    border:1px solid var(--line);
+  }
+  .menu-card{
+    background:var(--paper);
+    padding:36px 26px;
+    min-height:230px;
+    display:flex; flex-direction:column;
+    transition:background .2s ease;
+  }
+  .menu-card:hover{background:#fff;}
+  .menu-icon{
+    width:38px; height:38px;
+    margin-bottom:20px;
+    color:var(--rust);
+  }
+  .menu-card h3{font-size:19px; margin-bottom:10px;}
+  .menu-card p{font-size:14.5px; color:var(--ink-soft); flex-grow:1;}
+  .menu-tag{
+    margin-top:16px;
+    font-family:'IBM Plex Mono', monospace;
+    font-size:11px; letter-spacing:0.08em; text-transform:uppercase;
+    color:var(--gold);
+  }
+
+  /* REVIEWS */
+  .reviews-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:26px;
+  }
+  .review-card{
+    background:var(--paper);
+    border:1px solid var(--line);
+    padding:30px 26px;
+    display:flex; flex-direction:column;
+  }
+  .stars{color:var(--gold); font-size:15px; letter-spacing:2px; margin-bottom:16px;}
+  .review-card p{font-size:15.5px; color:var(--ink); flex-grow:1; line-height:1.65;}
+  .review-source{
+    margin-top:20px; padding-top:16px; border-top:1px solid var(--line);
+    font-family:'IBM Plex Mono', monospace; font-size:12px; color:var(--ink-soft);
+  }
+
+  /* VISIT */
+  .visit{background:var(--paper); border-top:1px solid var(--line);}
+  .visit .wrap{
+    display:grid; grid-template-columns:1fr 1fr; gap:64px;
+  }
+  .hours-table{width:100%; border-collapse:collapse; font-family:'IBM Plex Mono', monospace; font-size:14.5px;}
+  .hours-table tr{border-bottom:1px dashed var(--line);}
+  .hours-table td{padding:12px 4px; }
+  .hours-table td:last-child{text-align:right; color:var(--ink-soft);}
+  .hours-table tr.today td{color:var(--rust); font-weight:600;}
+  .visit-side{display:flex; flex-direction:column; justify-content:center;}
+  .visit-address{font-size:19px; font-family:'Fraunces', serif; margin-bottom:8px;}
+  .visit-line{color:var(--ink-soft); font-size:15px; margin-bottom:26px;}
+  .visit-actions{display:flex; gap:14px; flex-wrap:wrap;}
+
+  /* CTA BAND */
+  .cta-band{
+    background:var(--gold);
+    text-align:center;
+    padding:70px 0;
+  }
+  .cta-band h2{font-size:clamp(26px,3.4vw,38px); margin-bottom:18px;}
+  .cta-band p{color:var(--coffee-deep); opacity:0.75; margin-bottom:30px; font-size:17px;}
+  .cta-band .btn-primary:hover{background:var(--coffee);}
+
+  /* FOOTER */
+  footer{background:var(--coffee-deep); color:rgba(250,243,231,0.7); padding:56px 0 30px;}
+  .footer-top{
+    display:flex; justify-content:space-between; flex-wrap:wrap; gap:40px;
+    padding-bottom:36px; border-bottom:1px solid rgba(250,243,231,0.12);
+  }
+  .footer-logo{font-family:'Fraunces', serif; font-size:22px; color:var(--bg); margin-bottom:10px;}
+  .footer-tag{max-width:32ch; font-size:14.5px;}
+  .footer-cols{display:flex; gap:64px;}
+  .footer-col h4{
+    font-family:'IBM Plex Mono', monospace; font-size:11.5px; letter-spacing:0.1em;
+    text-transform:uppercase; color:var(--gold-soft); margin-bottom:16px;
+  }
+  .footer-col a, .footer-col p{display:block; font-size:14.5px; margin-bottom:10px; color:rgba(250,243,231,0.75);}
+  .footer-bottom{
+    display:flex; justify-content:space-between; padding-top:24px; font-size:12.5px; flex-wrap:wrap; gap:10px;
+  }
+
+  /* reveal */
+  .reveal{opacity:0; transform:translateY(18px); transition:opacity .7s ease, transform .7s ease;}
+  .reveal.in{opacity:1; transform:translateY(0);}
+
+  @media (max-width: 980px){
+    .hero .wrap{grid-template-columns:1fr;}
+    .hero-rings{display:none;}
+    .ticket{transform:rotate(0);}
+    .trust .wrap{grid-template-columns:repeat(2,1fr);}
+    .trust-item:nth-child(2){border-right:none;}
+    .menu-grid{grid-template-columns:repeat(2,1fr);}
+    .reviews-grid{grid-template-columns:1fr;}
+    .atmosphere .wrap{grid-template-columns:1fr;}
+    .visit .wrap{grid-template-columns:1fr;}
+    .nav-links{display:none;}
+    .footer-top{flex-direction:column;}
+  }
+  @media (max-width:560px){
+    .menu-grid{grid-template-columns:1fr;}
+    .hero-actions .btn{flex:1; justify-content:center;}
+  }
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <nav>
+      <div class="logo">Coco's <span>at Gateway</span></div>
+      <div class="nav-links">
+        <a href="#menu">Menu</a>
+        <a href="#atmosphere">About</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#visit">Visit</a>
+      </div>
+      <div class="nav-cta">
+        <span class="nav-phone">0999 10 99 19</span>
+        <a class="btn btn-primary" href="tel:+265999109919">Call now</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-copy">
+      <div class="eyebrow">Café · Area 10, Gateway Mall</div>
+      <h1>Slow mornings, <em>good coffee</em>, better company.</h1>
+      <p class="hero-sub">Coco's at Gateway is the corner of The Gateway Mall people return to for a proper flat white, an unhurried brunch, and a table worth lingering at. Dine in or grab it on the way out.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="tel:+265999109919">Call to reserve a table</a>
+        <a class="btn btn-ghost" href="https://www.google.com/maps/place/?q=place_id:ChIJdShetwDTIRkRX7BADPYiGFQ" target="_blank" rel="noopener">Get directions</a>
+      </div>
+      <div class="hero-meta">
+        <span><strong>4.1★</strong> · 66 Google reviews</span>
+        <span><strong>Dine-in</strong> &amp; takeaway</span>
+        <span>Inside <strong>The Gateway Mall</strong></span>
+      </div>
+    </div>
+
+    <div class="ticket-stage">
+      <svg class="hero-rings" viewBox="0 0 420 420" fill="none" aria-hidden="true">
+        <circle cx="210" cy="210" r="150" stroke="#C89B3C" stroke-opacity="0.35" stroke-width="1"/>
+        <circle cx="210" cy="210" r="115" stroke="#8C3B2E" stroke-opacity="0.3" stroke-width="1"/>
+        <circle cx="210" cy="210" r="80" stroke="#35513B" stroke-opacity="0.3" stroke-width="1"/>
+        <g stroke="#C89B3C" stroke-width="2.5" stroke-linecap="round" opacity="0.7">
+          <path class="steam-line" d="M150 90 C 140 70, 160 55, 150 35"/>
+          <path class="steam-line" d="M180 95 C 170 75, 190 60, 180 40"/>
+          <path class="steam-line" d="M210 90 C 200 70, 220 55, 210 35"/>
+        </g>
+      </svg>
+      <div class="ticket">
+        <div class="ticket-row"><span>ORDER TICKET</span><span id="ticket-date"></span></div>
+        <div class="ticket-title">Coco's at Gateway</div>
+        <div id="status-pill" class="status-pill open"><span class="status-dot"></span><span id="status-text">Checking hours…</span></div>
+        <div class="ticket-row"><span>Today</span><span id="today-hours">—</span></div>
+        <div class="ticket-row"><span>Service</span><span>Dine-in / Takeaway</span></div>
+        <div class="ticket-row"><span>Rating</span><span>4.1 / 5</span></div>
+        <p class="ticket-note">Plus code 2PHR+QJ5 — ground floor, The Gateway Mall, Area 10, Lilongwe.</p>
+        <div class="ticket-stamp">OPEN<br>TODAY</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="trust">
+  <div class="wrap">
+    <div class="trust-item">
+      <span class="trust-label">Rating</span>
+      <span class="trust-value">4.1 ★ (66)</span>
+    </div>
+    <div class="trust-item">
+      <span class="trust-label">Today</span>
+      <span class="trust-value" id="trust-hours">—</span>
+    </div>
+    <div class="trust-item">
+      <span class="trust-label">Service</span>
+      <span class="trust-value">Dine-in &amp; takeaway</span>
+    </div>
+    <div class="trust-item">
+      <span class="trust-label">Where</span>
+      <span class="trust-value">Gateway Mall</span>
+    </div>
+  </div>
+</div>
+
+<section class="atmosphere" id="atmosphere">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">The room</div>
+      <h2>An easy place to disappear into for an hour.</h2>
+      <p class="copy">Regulars describe the same thing before the coffee even arrives: a room that feels warm rather than styled, easy to settle into for a Saturday catch-up or a slow afternoon date. It's become a go-to spot for people passing through the mall who decide to stay longer than planned.</p>
+      <p class="copy">Portions are sized for one, service leans relaxed rather than rushed, and the kitchen is worth the occasional wait — most visitors say the food and the atmosphere make up for it.</p>
+    </div>
+    <div class="bean-panel">
+      <div class="bean-dots"></div>
+      <p class="quote">"Perfect for an afternoon date — great food, great service, and a room that puts you at ease."</p>
+      <p class="attrib">— paraphrased from a Google review</p>
+    </div>
+  </div>
+</section>
+
+<section id="menu">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">On the counter</div>
+      <h2>What to order</h2>
+      <p>A café menu built around coffee done properly, a brunch you can take your time with, and a few things worth saving room for.</p>
+    </div>
+    <div class="menu-grid">
+      <div class="menu-card">
+        <svg class="menu-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4 9h13v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5V9Z"/><path d="M17 10h1.5a2.5 2.5 0 0 1 0 5H17"/><path d="M8 3c0 1.2-1 1.2-1 2.4S8 7.8 8 9M12 3c0 1.2-1 1.2-1 2.4S12 7.8 12 9"/></svg>
+        <h3>Coffee &amp; espresso</h3>
+        <p>Flat whites, lattes and pour-overs, made to order — the reason most people first walk in.</p>
+        <span class="menu-tag">Counter favourite</span>
+      </div>
+      <div class="menu-card">
+        <svg class="menu-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="12" r="9"/><path d="M8 12h8M12 8v8"/></svg>
+        <h3>All-day brunch</h3>
+        <p>Plates built for a proper sit-down meal, served through lunch and into the afternoon.</p>
+        <span class="menu-tag">Kitchen</span>
+      </div>
+      <div class="menu-card">
+        <svg class="menu-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4 12a8 8 0 0 1 16 0" /><path d="M2 12h20M6 12v6h12v-6"/></svg>
+        <h3>Light bites</h3>
+        <p>Sandwiches, salads and snacks for a shorter stop between errands at the mall.</p>
+        <span class="menu-tag">Takeaway-friendly</span>
+      </div>
+      <div class="menu-card">
+        <svg class="menu-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 3c2 2.5 5 5.5 5 9a5 5 0 0 1-10 0c0-3.5 3-6.5 5-9Z"/></svg>
+        <h3>Sweet treats</h3>
+        <p>Cake and pastry to go with a second coffee, if the first one talked you into staying.</p>
+        <span class="menu-tag">Pairs with coffee</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="reviews">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Word of mouth</div>
+      <h2>From people who've pulled up a chair</h2>
+      <p>66 reviews and counting on Google — here's the shape of what they say, in their own words.</p>
+    </div>
+    <div class="reviews-grid">
+      <div class="review-card">
+        <div class="stars">★★★★★</div>
+        <p>A welcoming spot with a genuinely relaxed atmosphere — came in for a coffee break and the latte alone was worth the trip back.</p>
+        <div class="review-source">Google review · Local guide</div>
+      </div>
+      <div class="review-card">
+        <div class="stars">★★★★★</div>
+        <p>A small, charming find in Area 10 — the food was good and the setting felt just right, though portions suit one person rather than sharing.</p>
+        <div class="review-source">Google review · Visitor</div>
+      </div>
+      <div class="review-card">
+        <div class="stars">★★★★☆</div>
+        <p>Great for a date — the food was worth the wait and the service, once it arrived, was attentive from start to finish.</p>
+        <div class="review-source">Google review · Regular</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="cta-band">
+  <div class="wrap">
+    <h2>Save the table before someone else does.</h2>
+    <p>Ground floor, The Gateway Mall, Area 10 — open every day except Tuesday.</p>
+    <a class="btn btn-primary" href="tel:+265999109919">Call 0999 10 99 19</a>
+  </div>
+</div>
+
+<section class="visit" id="visit">
+  <div class="wrap">
+    <div>
+      <table class="hours-table" id="hours-table">
+        <tr data-day="1"><td>Monday</td><td>8:30 AM – 5:00 PM</td></tr>
+        <tr data-day="2"><td>Tuesday</td><td>Closed</td></tr>
+        <tr data-day="3"><td>Wednesday</td><td>8:30 AM – 5:00 PM</td></tr>
+        <tr data-day="4"><td>Thursday</td><td>8:00 AM – 10:00 PM</td></tr>
+        <tr data-day="5"><td>Friday</td><td>8:00 AM – 10:00 PM</td></tr>
+        <tr data-day="6"><td>Saturday</td><td>8:00 AM – 10:00 PM</td></tr>
+        <tr data-day="0"><td>Sunday</td><td>8:30 AM – 5:00 PM</td></tr>
+      </table>
+    </div>
+    <div class="visit-side">
+      <div class="eyebrow">Find us</div>
+      <p class="visit-address" style="margin-top:14px;">The Gateway Mall, Area 10</p>
+      <p class="visit-line">Lilongwe, Malawi · Plus code 2PHR+QJ5<br>0999 10 99 19</p>
+      <div class="visit-actions">
+        <a class="btn btn-primary" href="https://www.google.com/maps/place/?q=place_id:ChIJdShetwDTIRkRX7BADPYiGFQ" target="_blank" rel="noopener">Open in Google Maps</a>
+        <a class="btn btn-ghost" href="tel:+265999109919">Call now</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-top">
+      <div>
+        <div class="footer-logo">Coco's at Gateway</div>
+        <p class="footer-tag">A café inside The Gateway Mall, Area 10, Lilongwe — coffee, brunch, and a place to slow down.</p>
+      </div>
+      <div class="footer-cols">
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <a href="#menu">Menu</a>
+          <a href="#atmosphere">About</a>
+          <a href="#reviews">Reviews</a>
+          <a href="#visit">Visit</a>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <a href="tel:+265999109919">0999 10 99 19</a>
+          <p>The Gateway Mall, Area 10, Lilongwe</p>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> Coco's at Gateway</span>
+      <span>Open daily except Tuesday</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  const schedule = {
+    0: {open: 8*60+30, close: 17*60},
+    1: {open: 8*60+30, close: 17*60},
+    2: null,
+    3: {open: 8*60+30, close: 17*60},
+    4: {open: 8*60, close: 22*60},
+    5: {open: 8*60, close: 22*60},
+    6: {open: 8*60, close: 22*60}
+  };
+  const dayNames = ['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+
+  function fmt(mins){
+    let h = Math.floor(mins/60), m = mins%60;
+    const ap = h >= 12 ? 'PM' : 'AM';
+    let h12 = h % 12; if(h12 === 0) h12 = 12;
+    return h12 + (m ? ':' + String(m).padStart(2,'0') : ':00') + ' ' + ap;
+  }
+
+  const now = new Date();
+  const day = now.getDay();
+  const mins = now.getHours()*60 + now.getMinutes();
+  const today = schedule[day];
+
+  const pill = document.getElementById('status-pill');
+  const statusText = document.getElementById('status-text');
+  const todayHours = document.getElementById('today-hours');
+  const trustHours = document.getElementById('trust-hours');
+  const stamp = document.querySelector('.ticket-stamp');
+  const dateEl = document.getElementById('ticket-date');
+  dateEl.textContent = now.toLocaleDateString(undefined, {weekday:'short', month:'short', day:'numeric'});
+
+  let isOpen = false, label = 'Closed today';
+  if(today){
+    label = fmt(today.open) + ' – ' + fmt(today.close);
+    if(mins >= today.open && mins < today.close){
+      isOpen = true;
+    }
+  }
+  todayHours.textContent = today ? label : 'Closed';
+  trustHours.textContent = today ? label : 'Closed today';
+
+  if(isOpen){
+    pill.classList.add('open'); pill.classList.remove('closed');
+    statusText.textContent = 'Open now';
+    stamp.innerHTML = 'OPEN<br>NOW';
+  } else {
+    pill.classList.add('closed'); pill.classList.remove('open');
+    statusText.textContent = today ? 'Closed now' : 'Closed today';
+    stamp.innerHTML = 'SEE<br>HOURS';
+  }
+
+  document.querySelectorAll('#hours-table tr').forEach(tr => {
+    if(parseInt(tr.dataset.day) === day) tr.classList.add('today');
+  });
+
+  // scroll reveal
+  const revealEls = document.querySelectorAll('.menu-card, .review-card, .trust-item, .section-head');
+  revealEls.forEach(el => el.classList.add('reveal'));
+  if('IntersectionObserver' in window){
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, {threshold:0.15});
+    revealEls.forEach(el => io.observe(el));
+  } else {
+    revealEls.forEach(el => el.classList.add('in'));
+  }
+</script>
+
+</body>
+</html>
