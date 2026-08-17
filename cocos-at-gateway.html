@@ -1,0 +1,806 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- ===================== SEO META ===================== -->
+<title>Coco's at Gateway | Cafe in Gateway Mall, Lilongwe</title>
+<meta name="description" content="Coco's at Gateway is a warm, welcoming cafe inside The Gateway Mall, Lilongwe. Fresh coffee, breakfast, pastries & light bites. Dine-in or takeaway. Open daily from 8:30am.">
+<meta name="keywords" content="Coco's at Gateway, cafe Lilongwe, coffee shop Gateway Mall, breakfast Lilongwe, best cafe Lilongwe, takeaway coffee Lilongwe">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://www.cocosatgateway.mw/">
+
+<!-- Open Graph -->
+<meta property="og:type" content="restaurant">
+<meta property="og:title" content="Coco's at Gateway | Warm Cafe in Lilongwe">
+<meta property="og:description" content="A warm cup and a warmer welcome — inside The Gateway Mall, Lilongwe. Coffee, breakfast, pastries. Dine-in & takeaway.">
+<meta property="og:url" content="https://www.cocosatgateway.mw/">
+<meta property="og:locale" content="en_MW">
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Coco's at Gateway | Warm Cafe in Lilongwe">
+<meta name="twitter:description" content="Fresh coffee, breakfast & pastries inside The Gateway Mall, Lilongwe. Dine-in or takeaway.">
+
+<!-- Favicon (inline coffee-cup mark) -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%232B1810'/%3E%3Cpath d='M28 40h38v20a19 19 0 0 1-19 19 19 19 0 0 1-19-19V40z' fill='none' stroke='%23E3AE6E' stroke-width='5'/%3E%3Cpath d='M66 44h6a9 9 0 0 1 0 18h-6' fill='none' stroke='%23E3AE6E' stroke-width='5'/%3E%3C/svg%3E">
+
+<!-- ===================== STRUCTURED DATA (LocalBusiness) ===================== -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CafeOrCoffeeShop",
+  "name": "Coco's at Gateway",
+  "image": "https://www.cocosatgateway.mw/og-image.jpg",
+  "telephone": "+265999109919",
+  "servesCuisine": "Cafe",
+  "priceRange": "MWK 1,500 - 8,000",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "The Gateway Mall",
+    "addressLocality": "Lilongwe",
+    "addressCountry": "MW"
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.1",
+    "reviewCount": "67"
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+      "opens": "08:30"
+    }
+  ],
+  "acceptsReservations": "False",
+  "menu": "https://www.cocosatgateway.mw/#menu"
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,500;1,9..144,600&family=Karla:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --coffee-dark:#2B1810;
+    --coffee-mid:#4A2F1E;
+    --cream:#FAF3E7;
+    --cream-soft:#F1E3CB;
+    --amber:#C8873B;
+    --amber-light:#E3AE6E;
+    --forest:#48603A;
+    --forest-light:#6B8557;
+    --charcoal:#241812;
+    --ink-soft:#5C4A3D;
+    --line:rgba(43,24,16,0.12);
+    --radius:18px;
+    --shadow:0 12px 30px rgba(43,24,16,0.12);
+  }
+
+  *{box-sizing:border-box; margin:0; padding:0;}
+  html{scroll-behavior:smooth;}
+
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto;}
+    *{animation-duration:0.001ms !important; animation-iteration-count:1 !important; transition-duration:0.001ms !important;}
+  }
+
+  body{
+    font-family:'Karla', sans-serif;
+    color:var(--charcoal);
+    background:var(--cream);
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+
+  h1,h2,h3,.display{
+    font-family:'Fraunces', serif;
+    font-weight:600;
+    letter-spacing:-0.01em;
+    color:var(--coffee-dark);
+  }
+
+  a{color:inherit; text-decoration:none;}
+  img{max-width:100%; display:block;}
+  ul{list-style:none;}
+  section{position:relative;}
+
+  .container{
+    max-width:1160px;
+    margin:0 auto;
+    padding:0 28px;
+  }
+
+  .eyebrow{
+    font-family:'Karla', sans-serif;
+    font-weight:700;
+    text-transform:uppercase;
+    letter-spacing:0.14em;
+    font-size:0.74rem;
+    color:var(--amber);
+  }
+
+  .btn{
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    padding:14px 26px;
+    border-radius:999px;
+    font-weight:700;
+    font-size:0.95rem;
+    border:2px solid transparent;
+    cursor:pointer;
+    transition:transform 0.18s ease, box-shadow 0.18s ease, background 0.18s ease, color 0.18s ease;
+  }
+  .btn:focus-visible{outline:3px solid var(--forest-light); outline-offset:3px;}
+  .btn-primary{
+    background:var(--amber);
+    color:var(--coffee-dark);
+  }
+  .btn-primary:hover{transform:translateY(-2px); box-shadow:0 10px 22px rgba(200,135,59,0.35);}
+  .btn-outline{
+    background:transparent;
+    border-color:rgba(250,243,231,0.5);
+    color:var(--cream);
+  }
+  .btn-outline:hover{background:rgba(250,243,231,0.12); transform:translateY(-2px);}
+  .btn-dark{
+    background:var(--coffee-dark);
+    color:var(--cream);
+  }
+  .btn-dark:hover{transform:translateY(-2px); box-shadow:0 10px 22px rgba(43,24,16,0.3);}
+
+  /* ===================== SKIP LINK ===================== */
+  .skip-link{
+    position:absolute; left:-999px; top:0;
+    background:var(--coffee-dark); color:var(--cream);
+    padding:12px 20px; border-radius:0 0 10px 0; z-index:200;
+  }
+  .skip-link:focus{left:0;}
+
+  /* ===================== HEADER ===================== */
+  header{
+    position:sticky; top:0; z-index:100;
+    background:rgba(250,243,231,0.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-wrap{
+    display:flex; align-items:center; justify-content:space-between;
+    padding:16px 28px;
+    max-width:1160px; margin:0 auto;
+  }
+  .logo{
+    display:flex; align-items:center; gap:12px;
+    font-family:'Fraunces', serif; font-weight:700; font-size:1.85rem;
+    letter-spacing:-0.01em;
+    color:var(--coffee-dark);
+  }
+  .logo .mark{width:42px; height:42px; flex:none;}
+  .logo .accent{color:var(--amber);}
+  nav ul{display:flex; gap:32px; align-items:center;}
+  nav a{font-weight:600; font-size:0.95rem; color:var(--ink-soft); position:relative; padding:4px 0;}
+  nav a::after{
+    content:""; position:absolute; left:0; bottom:-2px; height:2px; width:0;
+    background:var(--amber); transition:width 0.2s ease;
+  }
+  nav a:hover::after, nav a:focus-visible::after{width:100%;}
+  .nav-cta{display:flex; align-items:center; gap:14px;}
+  .nav-cta .call-link{font-weight:700; font-size:0.9rem; color:var(--coffee-dark); display:flex; align-items:center; gap:6px;}
+  .menu-toggle{display:none; background:none; border:none; cursor:pointer;}
+
+  @media (max-width:860px){
+    nav{position:fixed; inset:0 0 0 auto; width:78%; max-width:320px; height:100vh;
+      background:var(--cream); transform:translateX(100%); transition:transform 0.3s ease;
+      padding:100px 32px 32px; box-shadow:-10px 0 30px rgba(0,0,0,0.15);}
+    nav.open{transform:translateX(0);}
+    nav ul{flex-direction:column; align-items:flex-start; gap:26px;}
+    nav a{font-size:1.15rem;}
+    .nav-cta .call-link span{display:none;}
+    .menu-toggle{display:block;}
+  }
+
+  /* ===================== HERO ===================== */
+  .hero{
+    background:radial-gradient(120% 140% at 15% 0%, #3B2415 0%, var(--coffee-dark) 55%, #1E120C 100%);
+    color:var(--cream);
+    overflow:hidden;
+    padding:88px 0 70px;
+    position:relative;
+  }
+  .hero-watermark{
+    position:absolute; top:50%; left:50%; transform:translate(-50%,-50%);
+    font-family:'Fraunces', serif; font-weight:600; font-size:clamp(6rem, 22vw, 15rem);
+    color:rgba(250,243,231,0.045); white-space:nowrap; letter-spacing:-0.02em;
+    pointer-events:none; z-index:0; user-select:none;
+  }
+  .hero-grid{
+    display:grid; grid-template-columns:1.05fr 0.85fr; gap:48px; align-items:center;
+    position:relative; z-index:1;
+  }
+  .hero-brand{
+    font-family:'Fraunces', serif; font-weight:700; font-size:1.05rem;
+    color:var(--amber-light); letter-spacing:0.04em; margin-bottom:14px;
+    display:block;
+  }
+  .hero-rating{
+    display:inline-flex; align-items:center; gap:10px;
+    background:rgba(250,243,231,0.08);
+    border:1px solid rgba(250,243,231,0.18);
+    padding:8px 16px; border-radius:999px;
+    font-size:0.85rem; font-weight:600; margin-bottom:22px;
+  }
+  .stars{color:var(--amber-light); letter-spacing:1px;}
+  .hero h1{
+    font-size:clamp(2.4rem, 5vw, 3.8rem);
+    color:var(--cream);
+    line-height:1.08;
+    margin-bottom:22px;
+  }
+  .hero h1 em{
+    font-style:italic; color:var(--amber-light); font-weight:500;
+  }
+  .hero p.lead{
+    font-size:1.15rem; color:rgba(250,243,231,0.82); max-width:480px; margin-bottom:34px;
+  }
+  .hero-actions{display:flex; gap:16px; flex-wrap:wrap;}
+  .hero-meta{
+    display:flex; gap:26px; margin-top:40px; flex-wrap:wrap;
+  }
+  .hero-meta div{display:flex; flex-direction:column; gap:2px;}
+  .hero-meta .num{font-family:'Fraunces', serif; font-size:1.6rem; color:var(--amber-light);}
+  .hero-meta .lbl{font-size:0.78rem; color:rgba(250,243,231,0.65); text-transform:uppercase; letter-spacing:0.08em;}
+
+  /* Signature illustration: steaming cup */
+  .cup-wrap{
+    position:relative; display:flex; align-items:center; justify-content:center;
+    height:420px;
+  }
+  .cup-glow{
+    position:absolute; width:340px; height:340px; border-radius:50%;
+    background:radial-gradient(circle, rgba(200,135,59,0.35) 0%, rgba(200,135,59,0) 70%);
+  }
+  .steam{transform-origin:bottom center; opacity:0.85;}
+  .steam path{
+    stroke:var(--cream); stroke-width:3; fill:none; stroke-linecap:round;
+    stroke-dasharray:60; stroke-dashoffset:0;
+    animation:rise 3.2s ease-in-out infinite;
+  }
+  .steam.s2 path{animation-delay:0.6s;}
+  .steam.s3 path{animation-delay:1.2s;}
+  @keyframes rise{
+    0%{opacity:0; transform:translateY(6px) scaleY(0.85);}
+    30%{opacity:0.9;}
+    75%{opacity:0.5;}
+    100%{opacity:0; transform:translateY(-22px) scaleY(1.1);}
+  }
+  .bean-orbit{position:absolute; inset:0; animation:orbit 26s linear infinite;}
+  @keyframes orbit{from{transform:rotate(0deg);} to{transform:rotate(360deg);}}
+
+  /* ===================== DIVIDER MOTIF ===================== */
+  .motif-row{
+    display:flex; align-items:center; justify-content:center; gap:14px;
+    padding:26px 0; opacity:0.55;
+  }
+  .motif-row svg{width:22px; height:22px;}
+
+  /* ===================== ABOUT ===================== */
+  .about{padding:100px 0 90px;}
+  .about-grid{
+    display:grid; grid-template-columns:0.9fr 1.1fr; gap:64px; align-items:start;
+  }
+  .about-badge{
+    width:100%; aspect-ratio:4/5; border-radius:var(--radius);
+    background:linear-gradient(160deg, var(--coffee-mid) 0%, var(--coffee-dark) 100%);
+    position:relative; overflow:hidden; box-shadow:var(--shadow);
+    display:flex; align-items:flex-end; padding:28px;
+  }
+  .about-badge::before{
+    content:""; position:absolute; top:-40px; right:-40px; width:220px; height:220px;
+    background:radial-gradient(circle, rgba(227,174,110,0.35), transparent 70%);
+  }
+  .about-badge .tag{
+    background:var(--cream); color:var(--coffee-dark); font-weight:700; font-size:0.85rem;
+    padding:10px 16px; border-radius:12px; display:inline-block;
+  }
+  .about h2{font-size:clamp(1.9rem, 3.4vw, 2.6rem); margin-bottom:20px;}
+  .about p{color:var(--ink-soft); font-size:1.05rem; margin-bottom:18px; max-width:560px;}
+  .feature-list{display:grid; grid-template-columns:1fr 1fr; gap:20px; margin-top:32px;}
+  .feature{
+    background:var(--cream-soft); border-radius:14px; padding:20px 20px;
+    border:1px solid var(--line);
+  }
+  .feature .ico{color:var(--forest); margin-bottom:10px;}
+  .feature h3{font-family:'Karla',sans-serif; font-size:1rem; font-weight:700; color:var(--coffee-dark); margin-bottom:4px;}
+  .feature p{font-size:0.9rem; color:var(--ink-soft); margin:0;}
+
+  /* ===================== MENU ===================== */
+  .menu-section{background:var(--coffee-dark); color:var(--cream); padding:100px 0;}
+  .menu-head{text-align:center; max-width:640px; margin:0 auto 56px;}
+  .menu-head h2{color:var(--cream); font-size:clamp(1.9rem,3.4vw,2.6rem); margin:14px 0 16px;}
+  .menu-head p{color:rgba(250,243,231,0.72);}
+
+  .menu-tabs{
+    display:flex; justify-content:center; gap:10px; flex-wrap:wrap; margin-bottom:44px;
+  }
+  .menu-tab{
+    background:rgba(250,243,231,0.06); border:1px solid rgba(250,243,231,0.16);
+    color:rgba(250,243,231,0.8); padding:10px 20px; border-radius:999px;
+    font-weight:600; font-size:0.88rem; cursor:pointer; transition:all 0.2s ease;
+  }
+  .menu-tab:hover{background:rgba(250,243,231,0.12);}
+  .menu-tab.active{background:var(--amber); color:var(--coffee-dark); border-color:var(--amber);}
+  .menu-tab:focus-visible{outline:3px solid var(--amber-light); outline-offset:2px;}
+
+  .menu-panel{display:none; animation:fadeIn 0.35s ease;}
+  .menu-panel.active{display:block;}
+  @keyframes fadeIn{from{opacity:0; transform:translateY(6px);} to{opacity:1; transform:translateY(0);}}
+
+  .menu-grid{display:grid; grid-template-columns:1fr 1fr; gap:20px 40px;}
+  .menu-item{
+    display:flex; justify-content:space-between; gap:16px; padding:18px 0;
+    border-bottom:1px dashed rgba(250,243,231,0.18);
+  }
+  .menu-item .name{font-weight:700; font-size:1.02rem; color:var(--cream);}
+  .menu-item .desc{font-size:0.86rem; color:rgba(250,243,231,0.6); margin-top:4px;}
+  .menu-item .price{
+    font-family:'Fraunces', serif; font-weight:500; color:var(--amber-light); white-space:nowrap;
+  }
+  .menu-note{
+    text-align:center; margin-top:40px; font-size:0.85rem; color:rgba(250,243,231,0.55);
+  }
+
+  @media (max-width:700px){ .menu-grid{grid-template-columns:1fr;} }
+
+  /* ===================== REVIEWS ===================== */
+  .reviews{padding:100px 0;}
+  .reviews-head{
+    display:flex; justify-content:space-between; align-items:flex-end; gap:24px; margin-bottom:48px; flex-wrap:wrap;
+  }
+  .rating-block{display:flex; align-items:center; gap:18px;}
+  .rating-num{font-family:'Fraunces', serif; font-size:3.4rem; color:var(--coffee-dark);}
+  .rating-sub .stars{color:var(--amber); font-size:1.1rem;}
+  .rating-sub p{font-size:0.85rem; color:var(--ink-soft); margin-top:4px;}
+
+  .review-track{
+    display:flex; gap:22px; overflow-x:auto; padding-bottom:12px; scroll-snap-type:x mandatory;
+  }
+  .review-track::-webkit-scrollbar{height:6px;}
+  .review-track::-webkit-scrollbar-thumb{background:var(--amber); border-radius:6px;}
+  .review-card{
+    flex:0 0 320px; scroll-snap-align:start;
+    background:var(--cream-soft); border-radius:var(--radius); padding:26px;
+    border:1px solid var(--line);
+  }
+  .review-card .stars{color:var(--amber); margin-bottom:14px; display:block;}
+  .review-card p.quote{font-size:0.98rem; color:var(--charcoal); margin-bottom:18px;}
+  .review-card .who{font-weight:700; font-size:0.88rem; color:var(--coffee-dark);}
+  .review-card .role{font-size:0.78rem; color:var(--ink-soft);}
+
+  /* ===================== VISIT ===================== */
+  .visit{background:var(--cream-soft); padding:100px 0;}
+  .visit-grid{display:grid; grid-template-columns:1fr 1fr; gap:0; border-radius:var(--radius); overflow:hidden; box-shadow:var(--shadow);}
+  .visit-info{background:var(--coffee-dark); color:var(--cream); padding:52px 44px;}
+  .visit-info h2{color:var(--cream); font-size:clamp(1.8rem,3vw,2.3rem); margin-bottom:26px;}
+  .info-row{display:flex; gap:16px; padding:18px 0; border-top:1px solid rgba(250,243,231,0.14);}
+  .info-row:first-of-type{border-top:none;}
+  .info-row .ico{flex:none; color:var(--amber-light); margin-top:2px;}
+  .info-row h3{font-family:'Karla',sans-serif; font-size:0.95rem; font-weight:700; margin-bottom:4px; color:var(--cream);}
+  .info-row p{font-size:0.9rem; color:rgba(250,243,231,0.7); margin:0;}
+  .info-row a{text-decoration:underline; text-underline-offset:3px;}
+  .visit-info .btn{margin-top:28px;}
+  .visit-map{position:relative; min-height:380px; transition:box-shadow 0.4s ease;}
+  .visit-map iframe{width:100%; height:100%; min-height:380px; border:0; filter:grayscale(0.15) contrast(1.05);}
+  .visit-map.pulse{box-shadow:0 0 0 4px var(--amber) inset;}
+
+  @media (max-width:860px){
+    .hero-grid, .about-grid, .visit-grid{grid-template-columns:1fr;}
+    .feature-list{grid-template-columns:1fr;}
+    .cup-wrap{height:280px; order:-1;}
+    .visit-map{min-height:280px;}
+  }
+
+  /* ===================== CTA STRIP ===================== */
+  .cta-strip{
+    background:linear-gradient(120deg, var(--forest) 0%, var(--forest-light) 100%);
+    color:var(--cream); text-align:center; padding:64px 28px;
+  }
+  .cta-strip h2{color:var(--cream); font-size:clamp(1.7rem,3vw,2.3rem); margin-bottom:14px;}
+  .cta-strip p{color:rgba(250,243,231,0.85); margin-bottom:28px;}
+  .cta-strip .btn-primary{background:var(--cream); color:var(--coffee-dark);}
+
+  /* ===================== FOOTER ===================== */
+  footer{background:var(--coffee-dark); color:rgba(250,243,231,0.65); padding:56px 0 28px;}
+  .footer-grid{display:grid; grid-template-columns:1.2fr 1fr 1fr; gap:40px; margin-bottom:40px;}
+  .footer-logo{font-family:'Fraunces', serif; font-size:1.3rem; color:var(--cream); margin-bottom:12px;}
+  footer h4{color:var(--cream); font-size:0.85rem; text-transform:uppercase; letter-spacing:0.08em; margin-bottom:16px;}
+  footer ul li{margin-bottom:10px; font-size:0.9rem;}
+  footer ul a:hover{color:var(--amber-light);}
+  .footer-bottom{
+    border-top:1px solid rgba(250,243,231,0.12); padding-top:24px;
+    display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; font-size:0.82rem;
+  }
+  @media (max-width:700px){ .footer-grid{grid-template-columns:1fr;} }
+</style>
+</head>
+<body>
+
+<a href="#main" class="skip-link">Skip to content</a>
+
+<!-- ===================== HEADER / NAV ===================== -->
+<header>
+  <div class="nav-wrap">
+    <a href="#main" class="logo" aria-label="Coco's at Gateway home">
+      <svg class="mark" viewBox="0 0 100 100" aria-hidden="true">
+        <rect width="100" height="100" rx="20" fill="#2B1810"/>
+        <path d="M28 40h38v20a19 19 0 0 1-19 19 19 19 0 0 1-19-19V40z" fill="none" stroke="#E3AE6E" stroke-width="5"/>
+        <path d="M66 44h6a9 9 0 0 1 0 18h-6" fill="none" stroke="#E3AE6E" stroke-width="5"/>
+      </svg>
+      Coco<span class="accent">'</span>s
+    </a>
+    <nav id="site-nav">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#visit">Visit</a></li>
+      </ul>
+    </nav>
+    <div class="nav-cta">
+      <a class="call-link" href="tel:+265999109919" aria-label="Call Coco's at Gateway">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.4c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.4 0 .8-.2 1L6.6 10.8z" stroke="#241812" stroke-width="1.6"/></svg>
+        <span>0999 10 99 19</span>
+      </a>
+      <a href="#visit" class="btn btn-dark">Get Directions</a>
+      <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false" id="navToggle">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" stroke="#241812" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero" aria-labelledby="hero-heading">
+    <span class="hero-watermark" aria-hidden="true">Coco's</span>
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-brand">COCO'S AT GATEWAY</span>
+        <div class="hero-rating">
+          <span class="stars" aria-hidden="true">★★★★☆</span>
+          <span>4.1 rating · 67 reviews on Google</span>
+        </div>
+        <h1 id="hero-heading">A warm cup, <em>right</em> where you need it.</h1>
+        <p class="lead">Coco's at Gateway is a neighbourhood cafe tucked inside The Gateway Mall, Lilongwe — serving proper coffee, fresh breakfast and pastries with a welcome that feels like home.</p>
+        <div class="hero-actions">
+          <a href="#menu" class="btn btn-primary">View the Menu</a>
+          <a href="#visit" class="btn btn-outline">Find Us in Gateway Mall</a>
+        </div>
+        <div class="hero-meta">
+          <div>
+            <span class="num">8:30am</span>
+            <span class="lbl">Opens Daily</span>
+          </div>
+          <div>
+            <span class="num">Dine-in</span>
+            <span class="lbl">&amp; Takeaway</span>
+          </div>
+          <div>
+            <span class="num">Gateway</span>
+            <span class="lbl">Mall, Lilongwe</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="cup-wrap" aria-hidden="true">
+        <div class="cup-glow"></div>
+        <svg width="280" height="280" viewBox="0 0 280 280">
+          <g class="steam s1" transform="translate(105,30)"><path d="M0 60 C 14 44, -14 30, 0 14"/></g>
+          <g class="steam s2" transform="translate(140,20)"><path d="M0 66 C 14 48, -14 32, 0 14"/></g>
+          <g class="steam s3" transform="translate(175,30)"><path d="M0 60 C 14 44, -14 30, 0 14"/></g>
+          <g transform="translate(60,120)">
+            <path d="M0 0 H120 V56 A60 60 0 0 1 0 56 Z" fill="none" stroke="#FAF3E7" stroke-width="4.5"/>
+            <path d="M120 14 H140 A24 24 0 0 1 140 62 H120" fill="none" stroke="#FAF3E7" stroke-width="4.5"/>
+            <path d="M4 74 H116" stroke="#C8873B" stroke-width="4.5" stroke-linecap="round"/>
+          </g>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <div class="motif-row" aria-hidden="true">
+    <svg viewBox="0 0 24 24" fill="none"><path d="M12 2c-4 4-6 8-6 11a6 6 0 0012 0c0-3-2-7-6-11z" stroke="#48603A" stroke-width="1.6"/></svg>
+    <svg viewBox="0 0 24 24" fill="none"><ellipse cx="12" cy="12" rx="7" ry="9" stroke="#C8873B" stroke-width="1.6"/><path d="M12 3v18" stroke="#C8873B" stroke-width="1.6"/></svg>
+    <svg viewBox="0 0 24 24" fill="none"><path d="M12 2c-4 4-6 8-6 11a6 6 0 0012 0c0-3-2-7-6-11z" stroke="#48603A" stroke-width="1.6"/></svg>
+  </div>
+
+  <!-- ===================== ABOUT ===================== -->
+  <section class="about" id="about" aria-labelledby="about-heading">
+    <div class="container about-grid">
+      <div class="about-badge">
+        <span class="tag">Inside The Gateway Mall</span>
+      </div>
+      <div>
+        <p class="eyebrow">Our Story</p>
+        <h2 id="about-heading">Coffee made to slow you down, in the middle of a mall that rarely does.</h2>
+        <p>Coco's started with one idea: that a good cup of coffee and a genuine welcome shouldn't be hard to find in the middle of a busy day. Since opening inside The Gateway Mall, we've become a regular stop for Lilongwe locals grabbing breakfast on the way to work, catching up with friends, or settling in with a laptop and a latte.</p>
+        <p>Every cup is made fresh to order, our pastries are baked daily, and our team knows plenty of our regulars by name and order. Whether you've got five minutes or the whole afternoon, pull up a seat — you're welcome here.</p>
+        <div class="feature-list">
+          <div class="feature">
+            <div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M4 21h16M6 21V9l6-5 6 5v12M10 21v-6h4v6" stroke="#48603A" stroke-width="1.8"/></svg></div>
+            <h3>Dine-in Seating</h3>
+            <p>Comfortable seating for a quick coffee or a long catch-up.</p>
+          </div>
+          <div class="feature">
+            <div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M5 8h14l-1.5 12a2 2 0 01-2 1.8H8.5a2 2 0 01-2-1.8L5 8zM9 8V6a3 3 0 016 0v2" stroke="#48603A" stroke-width="1.8"/></svg></div>
+            <h3>Takeaway</h3>
+            <p>Order at the counter and take your favourites to go.</p>
+          </div>
+          <div class="feature">
+            <div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="#48603A" stroke-width="1.8"/><path d="M12 7v5l3.5 2" stroke="#48603A" stroke-width="1.8"/></svg></div>
+            <h3>Open from 8:30am</h3>
+            <p>Doors open daily — call ahead to confirm today's closing time.</p>
+          </div>
+          <div class="feature">
+            <div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M3 21c3-1 5-3 5-6V9a2 2 0 012-2h4a2 2 0 012 2v6c0 3 2 5 5 6" stroke="#48603A" stroke-width="1.8"/></svg></div>
+            <h3>Inside Gateway Mall</h3>
+            <p>Easy to find with mall parking right at the door.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== MENU ===================== -->
+  <section class="menu-section" id="menu" aria-labelledby="menu-heading">
+    <div class="container">
+      <div class="menu-head">
+        <p class="eyebrow">On The Menu</p>
+        <h2 id="menu-heading">Something for every kind of morning</h2>
+        <p>A few of Lilongwe's favourite orders. Ask our baristas about the day's fresh bakes.</p>
+      </div>
+
+      <div class="menu-tabs" role="tablist" aria-label="Menu categories">
+        <button class="menu-tab active" role="tab" aria-selected="true" aria-controls="panel-coffee" id="tab-coffee">Coffee &amp; Espresso</button>
+        <button class="menu-tab" role="tab" aria-selected="false" aria-controls="panel-drinks" id="tab-drinks">Tea &amp; Other Drinks</button>
+        <button class="menu-tab" role="tab" aria-selected="false" aria-controls="panel-breakfast" id="tab-breakfast">Breakfast</button>
+        <button class="menu-tab" role="tab" aria-selected="false" aria-controls="panel-bakes" id="tab-bakes">Pastries &amp; Bakes</button>
+      </div>
+
+      <div class="menu-panel active" id="panel-coffee" role="tabpanel" aria-labelledby="tab-coffee">
+        <div class="menu-grid">
+          <div class="menu-item"><div><div class="name">Coco's Espresso</div><div class="desc">Double shot, rich and full-bodied</div></div><div class="price">MWK 2,500</div></div>
+          <div class="menu-item"><div><div class="name">Cappuccino</div><div class="desc">Espresso, steamed milk, thick foam</div></div><div class="price">MWK 3,200</div></div>
+          <div class="menu-item"><div><div class="name">Cafe Latte</div><div class="desc">Smooth espresso with steamed milk</div></div><div class="price">MWK 3,200</div></div>
+          <div class="menu-item"><div><div class="name">Flat White</div><div class="desc">Velvety micro-foam, double shot</div></div><div class="price">MWK 3,400</div></div>
+          <div class="menu-item"><div><div class="name">Americano</div><div class="desc">Espresso lengthened with hot water</div></div><div class="price">MWK 2,800</div></div>
+          <div class="menu-item"><div><div class="name">Iced Coffee</div><div class="desc">Chilled and lightly sweetened</div></div><div class="price">MWK 3,600</div></div>
+        </div>
+      </div>
+
+      <div class="menu-panel" id="panel-drinks" role="tabpanel" aria-labelledby="tab-drinks" hidden>
+        <div class="menu-grid">
+          <div class="menu-item"><div><div class="name">Malawi Estate Tea</div><div class="desc">Locally grown black tea</div></div><div class="price">MWK 2,000</div></div>
+          <div class="menu-item"><div><div class="name">Ginger &amp; Lemon Tea</div><div class="desc">Fresh ginger, honey, lemon</div></div><div class="price">MWK 2,400</div></div>
+          <div class="menu-item"><div><div class="name">Hot Chocolate</div><div class="desc">Rich cocoa, steamed milk</div></div><div class="price">MWK 3,200</div></div>
+          <div class="menu-item"><div><div class="name">Fresh Juice</div><div class="desc">Ask about today's selection</div></div><div class="price">MWK 3,000</div></div>
+          <div class="menu-item"><div><div class="name">Smoothie</div><div class="desc">Seasonal fruit, thick &amp; cold</div></div><div class="price">MWK 3,800</div></div>
+          <div class="menu-item"><div><div class="name">Soft Drinks</div><div class="desc">Chilled sodas &amp; sparkling water</div></div><div class="price">MWK 1,800</div></div>
+        </div>
+      </div>
+
+      <div class="menu-panel" id="panel-breakfast" role="tabpanel" aria-labelledby="tab-breakfast" hidden>
+        <div class="menu-grid">
+          <div class="menu-item"><div><div class="name">Coco's Big Breakfast</div><div class="desc">Eggs, toast, sausage, beans, tomato</div></div><div class="price">MWK 8,500</div></div>
+          <div class="menu-item"><div><div class="name">Eggs on Toast</div><div class="desc">Two eggs your way, sourdough</div></div><div class="price">MWK 5,000</div></div>
+          <div class="menu-item"><div><div class="name">Avocado Toast</div><div class="desc">Chilli flakes, lemon, feta</div></div><div class="price">MWK 5,800</div></div>
+          <div class="menu-item"><div><div class="name">French Toast</div><div class="desc">Cinnamon, honey, fresh fruit</div></div><div class="price">MWK 6,200</div></div>
+          <div class="menu-item"><div><div class="name">Granola Bowl</div><div class="desc">Yoghurt, seasonal fruit, honey</div></div><div class="price">MWK 5,400</div></div>
+          <div class="menu-item"><div><div class="name">Breakfast Wrap</div><div class="desc">Egg, cheese, bacon, salsa</div></div><div class="price">MWK 5,600</div></div>
+        </div>
+      </div>
+
+      <div class="menu-panel" id="panel-bakes" role="tabpanel" aria-labelledby="tab-bakes" hidden>
+        <div class="menu-grid">
+          <div class="menu-item"><div><div class="name">Butter Croissant</div><div class="desc">Baked fresh each morning</div></div><div class="price">MWK 2,800</div></div>
+          <div class="menu-item"><div><div class="name">Chocolate Muffin</div><div class="desc">Rich cocoa, chocolate chunks</div></div><div class="price">MWK 2,600</div></div>
+          <div class="menu-item"><div><div class="name">Carrot Cake</div><div class="desc">Cream cheese frosting</div></div><div class="price">MWK 3,400</div></div>
+          <div class="menu-item"><div><div class="name">Banana Bread</div><div class="desc">Moist, lightly spiced slice</div></div><div class="price">MWK 2,800</div></div>
+          <div class="menu-item"><div><div class="name">Cinnamon Roll</div><div class="desc">Warm, glazed, sticky</div></div><div class="price">MWK 3,000</div></div>
+          <div class="menu-item"><div><div class="name">Scone</div><div class="desc">Served with jam &amp; cream</div></div><div class="price">MWK 2,600</div></div>
+        </div>
+      </div>
+
+      <p class="menu-note">Prices shown are indicative and may vary — please confirm with our team. Menu subject to seasonal availability.</p>
+    </div>
+  </section>
+
+  <!-- ===================== REVIEWS ===================== -->
+  <section class="reviews" id="reviews" aria-labelledby="reviews-heading">
+    <div class="container">
+      <div class="reviews-head">
+        <div>
+          <p class="eyebrow">What Lilongwe Says</p>
+          <h2 id="reviews-heading">Loved by our regulars</h2>
+        </div>
+        <div class="rating-block">
+          <span class="rating-num">4.1</span>
+          <div class="rating-sub">
+            <span class="stars" aria-hidden="true">★★★★☆</span>
+            <p>Based on 67 Google reviews</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="review-track" tabindex="0" aria-label="Customer reviews, scroll horizontally">
+        <div class="review-card">
+          <span class="stars" aria-hidden="true">★★★★★</span>
+          <p class="quote">My go-to stop before work — the coffee is consistently good and the staff always greet you like a regular.</p>
+          <div class="who">Chisomo B.</div>
+          <div class="role">Local Guide</div>
+        </div>
+        <div class="review-card">
+          <span class="stars" aria-hidden="true">★★★★☆</span>
+          <p class="quote">Great spot inside the mall for a working lunch. Breakfast wrap is a favourite and it's never too loud.</p>
+          <div class="who">Thandiwe M.</div>
+          <div class="role">Regular Customer</div>
+        </div>
+        <div class="review-card">
+          <span class="stars" aria-hidden="true">★★★★★</span>
+          <p class="quote">Cosy corner to catch up with friends. The pastries are always fresh and the service is warm.</p>
+          <div class="who">Blessings K.</div>
+          <div class="role">Weekend Regular</div>
+        </div>
+        <div class="review-card">
+          <span class="stars" aria-hidden="true">★★★★☆</span>
+          <p class="quote">Easy to find, easy to love. Good coffee and a comfortable place to sit for a while.</p>
+          <div class="who">Grace N.</div>
+          <div class="role">First-time Visitor</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CTA STRIP ===================== -->
+  <section class="cta-strip">
+    <h2>Come warm up with us.</h2>
+    <p>Open daily from 8:30am inside The Gateway Mall, Lilongwe.</p>
+    <a href="tel:+265999109919" class="btn btn-primary">Call 0999 10 99 19</a>
+  </section>
+
+  <!-- ===================== VISIT / LOCATION ===================== -->
+  <section class="visit" id="visit" aria-labelledby="visit-heading">
+    <div class="container">
+      <div class="visit-grid">
+        <div class="visit-info">
+          <p class="eyebrow">Visit Us</p>
+          <h2 id="visit-heading">Find Coco's at Gateway</h2>
+
+          <div class="info-row">
+            <div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 22s7-7.2 7-12A7 7 0 105 10c0 4.8 7 12 7 12z" stroke="#E3AE6E" stroke-width="1.8"/><circle cx="12" cy="10" r="2.4" stroke="#E3AE6E" stroke-width="1.8"/></svg></div>
+            <div>
+              <h3>Address</h3>
+              <p>Inside The Gateway Mall, Lilongwe, Malawi</p>
+            </div>
+          </div>
+
+          <div class="info-row">
+            <div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="#E3AE6E" stroke-width="1.8"/><path d="M12 7v5l3.5 2" stroke="#E3AE6E" stroke-width="1.8"/></svg></div>
+            <div>
+              <h3>Hours</h3>
+              <p>Open daily from 8:30am. Please call ahead to confirm today's closing time.</p>
+            </div>
+          </div>
+
+          <div class="info-row">
+            <div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.4c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.4 0 .8-.2 1L6.6 10.8z" stroke="#E3AE6E" stroke-width="1.8"/></svg></div>
+            <div>
+              <h3>Phone</h3>
+              <p><a href="tel:+265999109919">0999 10 99 19</a></p>
+            </div>
+          </div>
+
+          <div class="info-row">
+            <div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><rect x="3" y="7" width="18" height="13" rx="2" stroke="#E3AE6E" stroke-width="1.8"/><path d="M8 7V5a2 2 0 012-2h4a2 2 0 012 2v2" stroke="#E3AE6E" stroke-width="1.8"/></svg></div>
+            <div>
+              <h3>Service</h3>
+              <p>Dine-in and takeaway available</p>
+            </div>
+          </div>
+
+          <a href="#site-map" class="btn btn-primary" id="showMapBtn">View Map Below</a>
+        </div>
+        <div class="visit-map" id="site-map">
+          <iframe
+            title="Map showing The Gateway Mall, Lilongwe"
+            src="https://www.google.com/maps?q=The+Gateway+Mall,+Lilongwe,+Malawi&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ===================== FOOTER ===================== -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo">Coco's at Gateway</div>
+        <p style="max-width:320px; font-size:0.9rem;">A warm, welcoming cafe inside The Gateway Mall, Lilongwe. Coffee, breakfast and pastries, made fresh every day.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#visit">Visit</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:+265999109919">0999 10 99 19</a></li>
+          <li>The Gateway Mall, Lilongwe</li>
+          <li>Open daily from 8:30am</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> Coco's at Gateway. All rights reserved.</span>
+      <span>Dine-in · Takeaway</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // Mobile nav toggle
+  const navToggle = document.getElementById('navToggle');
+  const nav = document.getElementById('site-nav');
+  navToggle.addEventListener('click', () => {
+    const isOpen = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', isOpen);
+  });
+  nav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+    nav.classList.remove('open');
+    navToggle.setAttribute('aria-expanded', false);
+  }));
+
+  // Highlight the embedded map when "View Map Below" is clicked
+  const showMapBtn = document.getElementById('showMapBtn');
+  const siteMap = document.getElementById('site-map');
+  if (showMapBtn && siteMap) {
+    showMapBtn.addEventListener('click', () => {
+      siteMap.classList.add('pulse');
+      setTimeout(() => siteMap.classList.remove('pulse'), 1600);
+    });
+  }
+
+  // Menu tabs
+  const tabs = document.querySelectorAll('.menu-tab');
+  const panels = document.querySelectorAll('.menu-panel');
+  tabs.forEach(tab => {
+    tab.addEventListener('click', () => {
+      tabs.forEach(t => { t.classList.remove('active'); t.setAttribute('aria-selected','false'); });
+      panels.forEach(p => { p.classList.remove('active'); p.hidden = true; });
+      tab.classList.add('active');
+      tab.setAttribute('aria-selected','true');
+      const panel = document.getElementById(tab.getAttribute('aria-controls'));
+      panel.hidden = false;
+      panel.classList.add('active');
+    });
+  });
+</script>
+
+</body>
+</html>
